@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>🎓 Student Hub</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#resources">Resources</a>
+            <a href="#events">Events</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <p>YOUR CAMPUS, YOUR SPACE</p>
+        <h1>Welcome to <span>Student Hub!</span></h1>
+        <p>Learn, Explore, Create and Grow.</p>
+
+        <button onclick="document.getElementById('resources').scrollIntoView({behavior:'smooth'})">
+            Get Started
+        </button>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources" id="resources">
+
+        <h1>Explore Your Resources 📚</h1>
+        <p>Everything you need in one place.</p>
+
+        <div class="cards">
+
+            <div class="card purple">
+                <h2>📖</h2>
+                <h3>Study Notes</h3>
+                <p>Prepare for exams with useful study material.</p>
+                <button onclick="window.open('https://www.w3schools.com/', '_blank')">
+                    Explore
+                </button>
+            </div>
+
+            <div class="card pink">
+                <h2>💻</h2>
+                <h3>Learn Coding</h3>
+                <p>Improve your programming skills.</p>
+                <button onclick="window.open('https://www.programiz.com/', '_blank')">
+                    Explore
+                </button>
+            </div>
+
+            <div class="card yellow">
+                <h2>🎨</h2>
+                <h3>Creative Corner</h3>
+                <p>Discover new ideas and creativity.</p>
+                <button onclick="window.open('https://www.canva.com/', '_blank')">
+                    Explore
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events" id="events">
+
+        <h1>Campus Events 🎉</h1>
+
+        <div class="event-box">
+            <h3>💡 Innovation Day</h3>
+            <p>Showcase your ideas and creativity.</p>
+        </div>
+
+        <div class="event-box">
+            <h3>🎭 Cultural Fest</h3>
+            <p>Enjoy music, dance and entertainment.</p>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h1>About Student Hub 💜</h1>
+
+        <p>
+            Student Hub is a student-friendly website
+            created to make college life easier,
+            organised and more enjoyable.
+        </p>
+
+    </section>
+
+    <!-- Motivation Section -->
+    <section class="motivation">
+
+        <h1>Stay Motivated! ✨</h1>
+        <p>Every day is a new opportunity to learn.</p>
+
+        <button onclick="motivate()">
+            Get Motivation
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>🎓 Student Hub</h2>
+        <p>Made by students, for students.</p>
+        <p>© 2026 Student Hub</p>
+    </footer>
+
+  
+
+</body>
+</html>

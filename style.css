@@ -1,0 +1,206 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8f5ff;
+    color: #30264a;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #8055c7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #30264a;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a56be0;
+}
+
+/* Home Section */
+.hero {
+    background: linear-gradient(120deg, #e5d8ff, #ffdce9);
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 20px;
+}
+
+.hero h1 span {
+    color: #8055c7;
+}
+
+.hero p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+/* Buttons */
+button {
+    background-color: #8055c7;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #603b9e;
+    transform: scale(1.05);
+}
+
+/* Resources */
+.resources {
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.resources h1 {
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    padding: 30px 20px;
+    border-radius: 18px;
+    width: 30%;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h2 {
+    font-size: 40px;
+}
+
+.card h3 {
+    margin: 15px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+.purple {
+    background-color: #e5d9ff;
+}
+
+.pink {
+    background-color: #ffdeeb;
+}
+
+.yellow {
+    background-color: #fff0c7;
+}
+
+/* Events */
+.events {
+    background-color: #eee7ff;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.event-box {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 15px;
+}
+
+.event-box p {
+    margin-top: 10px;
+    color: #777;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 65px 15%;
+}
+
+.about p {
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* Motivation */
+.motivation {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(120deg, #ffdfeb, #e5d9ff);
+}
+
+.motivation p {
+    margin: 20px;
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    background-color: #30264a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
